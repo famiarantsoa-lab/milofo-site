@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coopérative Milofo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7f5;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, #1b5e20, #43a047);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: #2e7d32;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6') center/cover;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.btn {
+    background: #4caf50;
+    padding: 15px 25px;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+section {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+}
+
+.product {
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.blog img {
+    width: 100%;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Coopérative Milofo</h1>
+    <p>Valoriser les richesses naturelles de Madagascar</p>
+</header>
+
+<nav>
+    <a href="#about">À propos</a>
+    <a href="#products">Produits</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    <h1>Huiles essentielles naturelles</h1>
+    <p>Production locale • Qualité • Traçabilité</p>
+    <a href="#contact" class="btn">Nous contacter</a>
+</div>
+
+<section id="about">
+    <h2>À propos</h2>
+    <div class="card">
+        <p>
+        Basée dans le sud-est de Madagascar, la coopérative Milofo valorise les ressources naturelles
+        à travers la production d’huiles essentielles et produits agricoles.
+        </p>
+    </div>
+</section>
+
+<section id="products">
+    <h2>Nos produits</h2>
+    <div class="products">
+
+        <div class="product card">
+            <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108">
+            <p>Ravintsara</p>
+        </div>
+
+        <div class="product card">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+            <p>Niaouli</p>
+        </div>
+
+        <div class="product card">
+            <img src="https://images.unsplash.com/photo-1615485291234-4c68d1c6f826">
+            <p>Gingembre</p>
+        </div>
+
+        <div class="product card">
+            <img src="https://images.unsplash.com/photo-1604908177079-9c6a0fcb1c72">
+            <p>Cannelle</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="blog">
+    <h2>Blog</h2>
+    <div class="card blog">
+
+        <h3>La naissance de la Coopérative Milofo : valoriser les richesses naturelles de Madagascar</h3>
+
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+
+        <p><b>🌿 Introduction</b><br>
+        Au cœur du sud-est de Madagascar, une vision est née : valoriser les ressources naturelles locales tout en améliorant les conditions de vie des producteurs.</p>
+
+        <p><b>👥 Une initiative locale</b><br>
+        La coopérative Milofo regroupe des producteurs engagés dans une agriculture durable.</p>
+
+        <p><b>🔥 Transformation</b><br>
+        Nous produisons des huiles essentielles : Ravintsara, Niaouli, Gingembre, Cannelle.</p>
+
+        <p><b>🌍 Engagement</b><br>
+        Préservation de la biodiversité, traçabilité et durabilité.</p>
+
+        <p><b>🤝 Ouverture</b><br>
+        Nous cherchons des partenaires nationaux et internationaux.</p>
+
+        <p><b>📞 Contact</b><br>
+        Produits naturels et de qualité — contactez-nous pour collaborer.</p>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>📍 Madagascar</p>
+        <p>📱 WhatsApp : +261 XXX XXX XXX</p>
+        <p>📧 Email : famiarantsoa@gmail.com</p>
+    </div>
+</section>
+
+<a href="https://wa.me/261346140020" class="whatsapp">💬</a>
+
+<footer>
+    <p>© 2026 Coopérative Milofo</p>
+</footer>
+
+</body>
+</html>
